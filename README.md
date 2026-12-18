@@ -35,7 +35,7 @@ I believe in learning by building, writing clean code, and continuously improvin
 
 # Professional Experience
 
-# Software Full Stack Developer — Morwils
+1. Software Full Stack Developer — Morwils
 
 Working on the design, development, and maintenance of enterprise-level business applications.
 **Key Areas of Work:**
@@ -102,6 +102,65 @@ Personal learning and development focused on strengthening programming, database
 - ETL Pipeline Development
 - Data Transformation
 - Data Warehousing Fundamentals
+
+# 2. My CDAC Journey – PG-DAC
+
+My Post Graduate Diploma in Advanced Computing (PG-DAC) at **CDAC** was an important milestone in my software development journey.
+During the program, I gained practical exposure to programming, full stack development, database management, software engineering, and application development.
+
+# Technologies & Concepts Learned
+
+| Category | Technologies / Concepts |
+|---|---|
+| Programming Languages | Java, C# |
+| Frontend Development | ReactJS, HTML, CSS, JavaScript |
+| Backend Development | Java, Spring Boot, .NET Core |
+| Database Management | MySQL, SQL |
+| Software Development | OOP, Data Structures, REST APIs |
+| Development Practices | Full Stack Development, Database Design, Application Development |
+
+# Key Learnings
+
+- Understanding Object-Oriented Programming and software development fundamentals.
+- Building frontend applications using ReactJS.
+- Developing backend applications using Java, Spring Boot, and .NET Core.
+- Working with relational databases and SQL queries.
+- Understanding client-server architecture and REST API concepts.
+- Applying programming concepts to practical development projects.
+
+# CDAC Academic Project
+# Project: Aptitude Tutorial
+Online Aptitude learning & Assessment Platform
+
+**Project Overview**
+A Web Based application designed to help students prepare for aptitude examinations through structured learning material, practical questions, mock tests, and performance tracking.
+
+**Key Features**
+- User Authentication and Authorization
+- RBAC
+- CRUD Operations
+- Database Integration
+- Responsive User Interface
+- Backend API Development
+- Study material and MCQ Practice
+
+**Technology Stack**
+- Frontend: ReactJS
+- Backend: Java Spring Boot
+- Database: MySQL
+- Tools: GitHub, VS Code, Eclipse, Postman, etc
+
+**My Contribution**
+- Developed application features and modules.
+- Implimented frontend components and backend API integration.
+- Worked on database design and data management.
+- Implimeted authentification and role based access.
+
+**Project Repository:** https://github.com/AbhishekAhire-code/Aptitude-Tutorial
+
+# How It Shaped My Career
+CDAC helped me build a strong foundation in software development and gave me the confidence to work on real-world applications.
+I continued building upon these fundamentals through professional development at Morwils, focusing on Python, FastAPI, Flutter, and PostgreSQL.
 
 # Learning Roadmap (e-experience & l-learning)
 
